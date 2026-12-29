@@ -106,6 +106,42 @@ Users must configure their own credentials and knowledge base before running the
 ### Telegram Chatbot Demo
 
 ![Telegram Chatbot Demo](telegram-demo.png)
+## 🚀 Setup Instructions
+
+### Prerequisites
+
+- n8n
+- Supabase account
+- Ollama
+- Google Gemini API key
+- Telegram Bot Token
+
+### Installation
+
+1. Download and import both JSON workflows into n8n.
+2. Install the BGE-M3 embedding model:
+
+   ```bash
+   ollama pull bge-m3
+   ```
+
+3. Configure the Supabase database and knowledge base.
+4. Enable pgvector and configure the `documents` table
+   with 1024-dimensional embeddings and the
+   `match_documents` function.
+5. Configure your Supabase, Gemini, Ollama,
+   and Telegram credentials in n8n.
+6. Execute the Knowledge Base Ingestion workflow.
+7. Configure a publicly reachable HTTPS webhook
+   and activate the Customer Service AI Agent workflow.
+8. Test the chatbot through Telegram.
+
+### Note
+
+The published workflows do not include private
+credentials or the original academy database.
+You must provide your own knowledge base and
+credentials before running the project.
 
 ## 👨‍💻 Developer
 
