@@ -93,6 +93,19 @@ The knowledge base consists of three categories:
 Private credentials and deployment-specific identifiers have been removed from the published workflows.
 
 Users must configure their own credentials and knowledge base before running the project.
+## 📸 Project Screenshots
+
+### Knowledge Base Ingestion
+
+![Knowledge Base Ingestion](ingestion-workflow.png)
+
+### Customer Service AI Agent
+
+![Customer Service AI Agent](customer-service-workflow.png)
+
+### Telegram Chatbot Demo
+
+![Telegram Chatbot Demo](telegram-demo.png)
 
 ## 👨‍💻 Developer
 
